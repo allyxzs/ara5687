@@ -1,0 +1,33 @@
+{
+ "n": 5687,
+ "name": "Storm & Flood Preparedness Chronicler",
+ "function": "storm & flood preparedness chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#72efdd",
+ "layout": "wave",
+ "port": 56870,
+ "defaults": [
+  38.0,
+  9.5,
+  3.0,
+  8.0
+ ],
+ "result": [
+  28.5,
+  3.56,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Safety events to record (storm preparedness steps)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 78 a20 20 0 1 1 6-38 a24 24 0 0 1 44 8 a16 16 0 0 1-4 30 Z\" fill=\"none\" stroke=\"#72efdd\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M44 92 l-6 12 M66 92 l-6 12 M88 92 l-6 12\" stroke=\"#72efdd\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
