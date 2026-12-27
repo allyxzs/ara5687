@@ -1,0 +1,10 @@
+name: ara5687
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Storm & Flood Preparedness Chronicler — storm & flood preparedness chronicler with timeline, milestones, notes and retrospective (ARA 5687, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5687:
+    main: src/main.cr
